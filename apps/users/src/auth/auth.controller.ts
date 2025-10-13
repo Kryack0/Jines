@@ -1,9 +1,9 @@
 import { Body, Controller, Post, Req } from '@nestjs/common';
-import { AuthService } from './auth.service';
-import { LoginDto } from './dto/loginDto';
-import { RegistrationDto } from './dto/registrationDto';
+import { AuthService } from '@app/core/auth/auth.service';
+import { LoginDto } from '@app/core/auth/dto/loginDto';
+import { RegistrationDto } from '@app/core/auth/dto/registrationDto';
 
-@Controller('/v1/auth')
+@Controller('/auth')
 export class AuthController {
   constructor(private readonly authService: AuthService) {}
 

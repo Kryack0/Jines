@@ -1,12 +1,12 @@
 import { Injectable } from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
-import { User } from './entity/user';
+import { User } from '@app/core/users/entity/user';
 import { Repository } from 'typeorm';
-import { CreateUsersDto } from './dto/createUsersDto';
+import { CreateUsersDto } from '@app/core/users/dto/createUsersDto';
 import * as bcrypt from 'bcrypt';
-import { UpdateUsersDto } from './dto/updateUsersDto';
-import { Token } from './entity/token';
-import { TokenService } from '../token/token.service';
+import { UpdateUsersDto } from '@app/core/users/dto/updateUsersDto';
+import { Token } from '@app/core/users/entity/token';
+import { TokenService } from '@app/core/token/token.service';
 import { JwtService } from '@nestjs/jwt';
 
 @Injectable()

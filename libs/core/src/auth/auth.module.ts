@@ -1,13 +1,13 @@
 import { Module } from '@nestjs/common';
-import { AuthController } from './auth.controller';
+import { AuthController } from '../../../../apps/users/src/auth/auth.controller';
 import { AuthService } from './auth.service';
 import { AuthGuard } from './auth.guard';
 import { JwtModule } from '@nestjs/jwt';
 import { TypeOrmModule } from '@nestjs/typeorm';
-import { Token } from '../users/entity/token';
-import { User } from '../users/entity/user';
-import { TokenModule } from '../token/token.module';
-import { TokenService } from '../token/token.service';
+import { Token } from '@app/core/users/entity/token';
+import { User } from '@app/core/users/entity/user';
+import { TokenModule } from '@app/core/token/token.module';
+import { TokenService } from '@app/core/token/token.service';
 import { UsersService } from '../users/users.service';
 import { UsersModule } from '../users/users.module';
 

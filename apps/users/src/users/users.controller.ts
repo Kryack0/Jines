@@ -10,12 +10,12 @@ import {
   Req,
   UseGuards,
 } from '@nestjs/common';
-import { UsersService } from './users.service';
-import { CreateUsersDto } from './dto/createUsersDto';
-import { UpdateUsersDto } from './dto/updateUsersDto';
-import { AuthGuard } from '../auth/auth.guard';
+import { UsersService } from '@app/core/users/users.service';
+import { CreateUsersDto } from '@app/core/users/dto/createUsersDto';
+import { UpdateUsersDto } from '@app/core/users/dto/updateUsersDto';
+import { AuthGuard } from '@app/core/auth/auth.guard';
 
-@Controller('/v1/users')
+@Controller('/users')
 export class UsersController {
   constructor(private readonly userService: UsersService) {}
 
@@ -38,7 +38,6 @@ export class UsersController {
   async searchOneUser(@Param('userId', ParseIntPipe) userId: number) {
     return await this.userService.searchOneUser(userId);
   }
-
 
   @Delete('/delete-user/:userId')
   async deleteUser(@Param('userId', ParseIntPipe) userId: number) {

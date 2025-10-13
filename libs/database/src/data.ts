@@ -1,6 +1,7 @@
 import { config as dotenvConfig } from 'dotenv';
 import { DataSource, DataSourceOptions } from 'typeorm';
-
+import { User } from '@app/core/users/entity/user';
+import { Token } from '@app/core/users/entity/token';
 
 dotenvConfig({ path: '.env' });
 
